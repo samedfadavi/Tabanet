@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="10sp"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+        android:background="@drawable/homepage_background"
+        android:padding="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/tv_title2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="@string/name_sherkat"
+            android:textAlignment="center"
+
+            android:textColor="@android:color/black"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/sherkat_logo3"
+            app:layout_constraintStart_toStartOf="@+id/sherkat_logo3"
+            app:layout_constraintTop_toBottomOf="@+id/sherkat_logo3" />
+
+        <ImageView
+            android:id="@+id/sherkat_logo3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+
+            android:layout_centerHorizontal="true"
+
+
+            android:background="@android:color/transparent"
+            android:contentDescription="@null"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@mipmap/ic_logo1"
+            tools:ignore="MissingConstraints" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/homepage_background"
+        android:padding="20dp"
+        app:layout_constraintLeft_toLeftOf="@id/constraintLayout2"
+        app:layout_constraintRight_toRightOf="@id/constraintLayout2"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout2"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/iv_bazdid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@mipmap/ic_bazdidicon" />
+
+        <TextView
+            android:id="@+id/tvbazdid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="بازدید"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/iv_bazdid"
+            app:layout_constraintStart_toStartOf="@+id/iv_bazdid"
+            app:layout_constraintTop_toBottomOf="@+id/iv_bazdid" />
+
+        <ImageView
+            android:id="@+id/iv_mojri"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@mipmap/ic_mojriicon" />
+
+        <TextView
+            android:id="@+id/tvmojri"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="مجری"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/iv_mojri"
+            app:layout_constraintStart_toStartOf="@+id/iv_mojri"
+            app:layout_constraintTop_toBottomOf="@+id/iv_mojri" />
+
+        <ImageView
+            android:id="@+id/iv_nezarat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="@+id/iv_bazdid"
+            app:layout_constraintTop_toBottomOf="@+id/tvbazdid"
+            app:srcCompat="@mipmap/ic_nezaraticon" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="@+id/iv_nezarat"
+            app:layout_constraintTop_toBottomOf="@+id/tvnezarat"
+            app:srcCompat="@mipmap/ic_gozareshicon" />
+
+
+        <ImageView
+            android:id="@+id/iv_bargiri"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="@+id/iv_mojri"
+            app:layout_constraintTop_toBottomOf="@+id/tvmojri"
+            app:srcCompat="@mipmap/ic_bargiriicon" />
+
+        <ImageView
+            android:id="@+id/imageView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="@+id/iv_bargiri"
+            app:layout_constraintTop_toBottomOf="@+id/tvbargiri"
+            app:srcCompat="@mipmap/ic_kartablicon" />
+
+
+        <TextView
+            android:id="@+id/tvbargiri"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="ثبت بار"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/iv_bargiri"
+
+            app:layout_constraintStart_toStartOf="@+id/iv_bargiri"
+            app:layout_constraintTop_toBottomOf="@+id/iv_bargiri" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="کارپوشه"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/imageView6"
+            app:layout_constraintHorizontal_bias="0.417"
+            app:layout_constraintStart_toStartOf="@+id/imageView6"
+            app:layout_constraintTop_toBottomOf="@+id/imageView6" />
+
+
+        <TextView
+            android:id="@+id/tvnezarat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="نظارت"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/iv_nezarat"
+            app:layout_constraintStart_toStartOf="@+id/iv_nezarat"
+            app:layout_constraintTop_toBottomOf="@+id/iv_nezarat" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/yekan"
+            android:text="ثبت گزارش"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/imageView7"
+            app:layout_constraintHorizontal_bias="0.571"
+            app:layout_constraintStart_toStartOf="@+id/imageView7"
+            app:layout_constraintTop_toBottomOf="@+id/imageView7" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="نسخه"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="20sp"
+
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout3"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

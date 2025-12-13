@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/form_background">
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/side_nav_bar">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/standard_margin">
+
+            <LinearLayout
+                android:id="@+id/ll_add_to_project"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:background="#ffff3234"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:text="تجهیز در برنامه وجود ندارد. اضافه شود؟"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+
+                    <Button
+                        android:id="@+id/btn_add_to_project"
+                        android:layout_width="wrap_content"
+                        android:layout_height="35dp"
+                        android:layout_gravity="start"
+
+                        android:layout_marginRight="30dp"
+                        android:padding="5dp"
+                        android:text="بلی" />
+
+                    <Button
+                        android:id="@+id/btn_cancel_add_to_project"
+                        android:layout_width="wrap_content"
+                        android:layout_height="35dp"
+                        android:layout_gravity="start"
+
+                        android:layout_marginRight="30dp"
+                        android:padding="5dp"
+                        android:text="خیر" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginEnd="@dimen/standard_margin"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:background="@color/form_background"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/standard_margin"
+                    android:layout_marginLeft="@dimen/standard_margin"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:layout_marginEnd="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="پست فوق توزیع:"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:id="@+id/tv_pft"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+
+                        android:background="@drawable/selector_defult_spinner"
+                        android:padding="5dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/standard_margin"
+                    android:layout_marginLeft="@dimen/standard_margin"
+                    android:layout_marginEnd="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="فیدر فشار متوسط"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <Spinner
+                        android:id="@+id/sp_feeder"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+
+
+                        android:background="@drawable/selector_defult_spinner"
+                        android:padding="5dp" />
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:id="@+id/tv_ffm"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/card_selector"
+                        android:padding="5dp"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/standard_margin"
+                    android:layout_marginLeft="@dimen/standard_margin"
+                    android:layout_marginEnd="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="Object ID"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:id="@+id/tv_objectid"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/card_selector"
+                        android:padding="5dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/standard_margin"
+                    android:layout_marginLeft="@dimen/standard_margin"
+                    android:layout_marginEnd="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="Location"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:id="@+id/tv_xy"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/card_selector"
+                        android:padding="5dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginEnd="@dimen/standard_margin"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:background="@color/form_background"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:id="@+id/tbaTextView"
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="کد پست"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/code_post_tozi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:background="@drawable/selector_defult_spinner"
+
+                        android:ems="6"
+                        android:padding="5dp" />
+
+                    <CheckBox
+                        android:id="@+id/cb_bedone_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="فاقد کد پست"
+                        android:textDirection="ltr" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="نام  "
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/tv_nametajhiz"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+
+                        android:padding="5dp" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="آدرس  "
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/tv_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+
+                        android:padding="5dp" />
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingRight="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingStart="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:text=" کاربری"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_gravity="start"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black"
+                        android:layout_alignParentTop="true"
+                        />
+
+                    <Spinner
+                        android:layout_width="match_parent"
+                        android:layout_height="35dp"
+                        android:layout_marginRight="30dp"
+                        android:layout_gravity="start"
+                        android:background="@drawable/selector_defult_spinner"
+                        android:entries="@array/noe_karbari_paieh"
+                        android:padding="5dp"
+                        android:id="@+id/sp_noekarbari"
+                        android:layout_marginEnd="30dp" />
+
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="مالکیت"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <Spinner
+                        android:layout_width="match_parent"
+                        android:layout_height="35dp"
+                        android:layout_marginRight="30dp"
+                        android:layout_gravity="start"
+                        android:background="@drawable/selector_defult_spinner"
+                        android:entries="@array/noe_malekiat"
+                        android:padding="5dp"
+                        android:id="@+id/sp_noemalekiat"
+                        android:layout_marginEnd="30dp" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="سال احداث"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/tv_salesakht"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+                        android:maxLength="4"
+                        android:padding="5dp" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="ظرفیت"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <Spinner
+                        android:id="@+id/sp_zarfiat"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+                        android:entries="@array/zarfiat_item"
+                        android:gravity="center"
+                        android:padding="10dp" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="تعداد خروجی"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/count_tfz"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+android:inputType="number"
+                        android:padding="5dp"
+                        android:text="4" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/standard_margin"
+                    android:paddingLeft="@dimen/standard_margin"
+                    android:paddingEnd="@dimen/standard_margin"
+                    android:paddingRight="@dimen/standard_margin">
+
+                    <com.tba.pmbargiri.TbaTextView
+                        android:layout_width="@dimen/textView_width"
+                        android:layout_height="40dp"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="start"
+                        android:paddingEnd="5dp"
+                        android:text="توضیحات"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black" />
+
+                    <EditText
+                        android:id="@+id/count_tfz"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginEnd="30dp"
+                        android:layout_marginRight="30dp"
+                        android:background="@drawable/selector_defult_spinner"
+                        android:inputType="textMultiLine|text"
+                        android:padding="5dp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/txt_center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:text="" />
+
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/im_edittajhiz"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/side_nav_bar"
+
+                    android:clickable="true"
+                    android:elevation="20dp"
+                    android:ellipsize="middle"
+                    android:padding="10dp"
+                    android:text="ثبت اطلاعات بار" />
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</FrameLayout>

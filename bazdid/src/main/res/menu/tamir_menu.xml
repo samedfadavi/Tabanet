@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:apps="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/menu_tamirshode1"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات تعمیر شده-فشار متوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_tamirshode2"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات تعمیر شده-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_tamirshode3"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات تعمیر شده-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_tamirnashode1"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات تعمیر نشده-فشارمتوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_tamirnashode2"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات تعمیر نشده-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_tamirnashode3"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات تعمیر نشده-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+
+
+
+</menu>

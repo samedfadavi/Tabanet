@@ -1,0 +1,133 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_panel"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_gravity="center"
+    android:background="@android:color/transparent"
+
+    android:outlineProvider="paddedBounds"
+    tools:context="com.tba.pmnezarat.LoginActivity">
+
+    <!-- Login progress -->
+
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="76dp"
+        android:layout_marginTop="72dp"
+        android:layout_marginEnd="76dp"
+        android:layout_marginBottom="72dp"
+        android:background="@drawable/cell_shape2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/ib_bazdid"
+        android:layout_width="180dp"
+        android:layout_height="220dp"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="96dp"
+        android:layout_marginEnd="100dp"
+
+        android:background="@android:color/transparent"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/bazdid_icon" />
+
+    <TextView
+        android:id="@+id/tv_bazdid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="بازدید"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/ib_bazdid"
+        app:layout_constraintStart_toStartOf="@+id/ib_bazdid"
+        app:layout_constraintTop_toBottomOf="@+id/ib_bazdid" />
+    <ImageButton
+        android:id="@+id/ib_tamir"
+        android:layout_width="180dp"
+        android:layout_height="220dp"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="96dp"
+        android:layout_marginEnd="330dp"
+
+        android:background="@android:color/transparent"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/bazdid_icon" />
+
+    <TextView
+        android:id="@+id/tv_tamir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="تعمیر"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/ib_tamir"
+        app:layout_constraintStart_toStartOf="@+id/ib_tamir"
+        app:layout_constraintTop_toBottomOf="@+id/ib_tamir" />
+
+    <ImageButton
+        android:id="@+id/ib_nezarat_bazdid"
+        android:layout_width="180dp"
+        android:layout_height="220dp"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="388dp"
+        android:layout_marginEnd="112dp"
+
+        android:background="@android:color/transparent"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/bazdid_icon" />
+
+    <TextView
+        android:id="@+id/tv_nezaratbazdid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="نظارت بازدید"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/ib_nezarat_bazdid"
+        app:layout_constraintStart_toStartOf="@+id/ib_nezarat_bazdid"
+        app:layout_constraintTop_toBottomOf="@+id/ib_nezarat_bazdid" />
+
+    <ImageButton
+        android:id="@+id/ib_nezarattamir"
+        android:layout_width="180dp"
+        android:layout_height="220dp"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="388dp"
+        android:layout_marginEnd="328dp"
+
+        android:background="@android:color/transparent"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/bazdid_icon" />
+
+    <TextView
+        android:id="@+id/tv_nezarattamir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="نظارت تعمیر"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/ib_nezarattamir"
+        app:layout_constraintStart_toStartOf="@+id/ib_nezarattamir"
+        app:layout_constraintTop_toBottomOf="@+id/ib_nezarattamir" />
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

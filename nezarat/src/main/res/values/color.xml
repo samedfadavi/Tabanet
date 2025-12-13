@@ -1,0 +1,27 @@
+<resources>
+    <color name="guillotine_background">#444153</color>
+    <color name="guillotine_background_dark">#383547</color>
+    <color name="selected_item_color">#30d1d5</color>
+    <color name="c3">#0097DD</color>
+    <color name="c2">#47A315</color>
+    <color name="c1">#AF0707</color>
+    <color name="c4">#25E4C628</color>
+    <color name="c5">#792F9E</color>
+    <color name="c6">#8C480C</color>
+    <color name="c7">#3C5731</color>
+    <color name="c8">#0C73B1</color>
+    <color name="c9">#E4835C</color>
+    <color name="c10">#12423C</color>
+    <color name="c11">#DD3A82</color>
+    <color name="c12">#F3F23D</color>
+    <color name="c13">#18066A</color>
+     <color name="c14">#2CEAEA</color>
+    <color name="c15">#A48FD3</color>
+    <color name="c16">#827717</color>
+    <color name="c17">#06322A</color>
+    <color name="c18">#FD0808</color>
+    <color name="c19">#08FF21</color>
+    <color name="c20">#020932</color>
+
+
+</resources>

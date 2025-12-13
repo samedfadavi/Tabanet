@@ -1,0 +1,15 @@
+include ':bargiri'
+include ':nezarat'
+include ':mojri'
+include ':library'
+include ':bazdid'
+include ':arcgis-android-10.2.7'
+include ':app'
+rootProject.name = "Pm_Kordestan"
+
+
+
+include ':app'
+
+
+

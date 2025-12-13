@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    tools:showIn="@layout/activity_main_bazdid">
+
+    <item android:title=" بازدید"  >
+        <menu  >
+            <item
+                android:id="@+id/menu_bazdidhaie_emroz"
+                android:icon="@mipmap/ic_bazdidemroz"
+
+                android:title="بازدیدهای امروز "
+
+                />
+
+            <item
+                android:id="@+id/menu_bazdiadhaie_farda"
+                android:icon="@mipmap/ic_bazdidfarda"
+                android:title="بازدیدهای فردا"
+
+                />
+
+            <item
+                android:id="@+id/menu_bazdiadhaie_diroz"
+                android:icon="@mipmap/ic_bazdiddiroz"
+                android:title="بازدیدهای دیروز "
+
+                />
+
+            <item
+                android:id="@+id/menu_bazdidshode"
+                android:icon="@mipmap/ic_bazdidshode"
+                android:title="تجهیزات بازدید شده "
+
+                />
+
+            <item
+                android:id="@+id/menu_bazdidnashode"
+                android:icon="@mipmap/ic_bazdidnashode"
+                android:title="تجهیزات بازدید نشده"
+
+                />
+            <item
+                android:id="@+id/menu_search_tajhiz"
+                android:icon="@mipmap/ic_bazdiddiroz"
+                android:title="جستجوی  تجهیز"
+
+                />
+        </menu>
+    </item>
+
+    <item  android:title="تعمیر">
+        <menu>
+            <item
+                android:id="@+id/menu_tamirshode"
+                android:icon="@mipmap/ic_bazdidshode"
+                android:title="تجهیزات تعمیر شده "
+
+                />
+
+            <item
+                android:id="@+id/menu_tamirnashode"
+                android:icon="@mipmap/ic_bazdidnashode"
+                android:title="تجهیزات تعمیر نشده"
+
+                />
+
+            />
+        </menu>
+    </item>
+    <item android:title="تنظیمات">
+<menu>
+        <item   android:checkable="true"
+            android:actionLayout="@layout/action_checkbox"
+
+app:actionViewClass="androidx.appcompat.widget.AppCompatCheckBox"
+            android:title="مکانیاب"
+            android:id="@+id/menu_search_place"
+
+            />
+        <item   android:checkable="true"
+            android:actionLayout="@layout/action_checkbox"
+            app:actionViewClass="androidx.appcompat.widget.AppCompatCheckBox"
+
+            android:title="بازشدن خودکار فرم ثبت ایراد"
+            android:id="@+id/menu_open_form"
+
+            />
+
+        <item   android:checkable="true"
+            android:actionLayout="@layout/action_checkbox"
+            app:actionViewClass="androidx.appcompat.widget.AppCompatCheckBox"
+
+            android:title="بازدید تجهیزات خارج از برنامه"
+
+            android:id="@+id/menu_bazdid_moredi"
+
+            />
+    <item   android:checkable="true"
+
+
+        android:title="به روزرسانی چک لیست"
+
+        android:id="@+id/menu_update_chekclist"
+
+        />
+</menu>
+    </item>
+
+</menu>

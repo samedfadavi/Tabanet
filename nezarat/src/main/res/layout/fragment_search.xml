@@ -1,0 +1,269 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:paddingStart="@dimen/activity_horizontal_margin"
+    android:paddingEnd="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity"
+    android:clickable="true"
+android:scrollbars="horizontal"
+
+    android:nestedScrollingEnabled="true"
+    android:id="@+id/rellayout">
+
+<ScrollView
+    android:layout_width="wrap_content"
+    android:background="@drawable/cell_shape"
+    android:layout_height="wrap_content">
+
+   <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:divider="#ff8507ff"
+        android:dividerPadding="20dp"
+        android:showDividers="beginning|middle|end">
+
+
+
+       <TableRow
+
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           android:layout_alignParentTop="true"
+           android:layout_alignParentLeft="true"
+           android:layout_alignParentStart="true"
+           android:dividerPadding="20dp"
+           android:divider="#ff5371ff"
+           android:layoutMode="clipBounds"
+           android:longClickable="false"
+           android:showDividers="beginning|middle|end"
+           >
+           <com.tba.pmnezarat.TbaTextView
+               android:text="جستجوی:" android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+
+               android:layout_alignParentRight="true"
+               android:layout_alignParentEnd="true"
+               android:layout_gravity="start"
+               style="@style/BazdidObject"
+               android:layout_alignParentTop="true" />
+           <Spinner
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+          android:entries="@array/noetajhiz_item"
+               android:id="@+id/sp_noe_tajhiz"
+               android:layout_alignTop="@+id/textview1"
+               android:layout_toLeftOf="@+id/textview1"
+               android:layout_toStartOf="@+id/textview1"
+               android:spinnerMode="dropdown"
+               style="@style/BazdidObject" />
+
+
+
+       </TableRow>
+
+
+       <TableRow
+
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           android:layout_alignParentTop="true"
+           android:layout_alignParentLeft="true"
+           android:layout_alignParentStart="true"
+           android:dividerPadding="20dp"
+           android:divider="#ff5371ff"
+           android:layoutMode="clipBounds"
+           android:longClickable="false"
+           android:showDividers="beginning|middle|end"
+           >
+           <com.tba.pmnezarat.TbaTextView
+               android:text="براساس:" android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+
+               android:layout_alignParentRight="true"
+               android:layout_alignParentEnd="true"
+               android:layout_gravity="start"
+               style="@style/BazdidObject"
+               android:layout_alignParentTop="true" />
+           <Spinner
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:id="@+id/sp_field"
+               android:entries="@array/fields_item"
+               android:layout_alignTop="@+id/textview1"
+               android:layout_toLeftOf="@+id/textview1"
+               android:layout_toStartOf="@+id/textview1"
+               android:spinnerMode="dropdown"
+               style="@style/BazdidObject" />
+
+
+
+       </TableRow>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <TableRow
+           android:id="@+id/tr_address"
+
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           android:layout_alignParentTop="true"
+           android:layout_alignParentLeft="true"
+           android:layout_alignParentStart="true"
+           >
+           <com.tba.pmnezarat.TbaTextView
+               android:text="مقدار:"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+
+               android:textColor="#ffdd2340"
+               android:layout_gravity="start"
+               android:layout_below="@+id/sp_zirgoroh"
+               android:layout_toRightOf="@+id/sp_zirgoroh"
+               android:layout_toEndOf="@+id/sp_zirgoroh"
+               android:layout_marginTop="39dp"
+               style="@style/BazdidObject" />
+
+           <EditText
+               android:layout_width="70dp"
+               android:layout_height="48dp"
+               android:textAppearance="?android:attr/textAppearanceMedium"
+               android:id="@+id/tv_fieldvalue"
+               android:layout_gravity="center_vertical"
+
+               android:focusable="true"
+               android:focusableInTouchMode="true"
+
+               android:editable="true"
+               android:inputType="text" />
+
+       </TableRow>
+       <TableRow
+           android:id="@+id/tr_x"
+
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           android:layout_alignParentTop="true"
+           android:layout_alignParentLeft="true"
+           android:layout_alignParentStart="true"
+           >
+           <com.tba.pmnezarat.TbaTextView
+               android:text=":X"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+
+               android:textColor="#ffdd2340"
+               android:layout_gravity="start"
+               android:layout_below="@+id/sp_zirgoroh"
+               android:layout_toRightOf="@+id/sp_zirgoroh"
+               android:layout_toEndOf="@+id/sp_zirgoroh"
+               android:layout_marginTop="39dp"
+               style="@style/BazdidObject" />
+
+           <EditText
+               android:layout_width="70dp"
+               android:layout_height="48dp"
+               android:textAppearance="?android:attr/textAppearanceMedium"
+               android:id="@+id/tv_x"
+               android:layout_gravity="center_vertical"
+
+               android:focusable="true"
+               android:focusableInTouchMode="true"
+
+               android:editable="true"
+               android:inputType="text" />
+
+       </TableRow>
+       <TableRow
+           android:id="@+id/tr_y"
+
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           android:layout_alignParentTop="true"
+           android:layout_alignParentLeft="true"
+           android:layout_alignParentStart="true"
+           >
+           <com.tba.pmnezarat.TbaTextView
+               android:text=":Y"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+
+               android:textColor="#ffdd2340"
+               android:layout_gravity="start"
+               android:layout_below="@+id/sp_zirgoroh"
+               android:layout_toRightOf="@+id/sp_zirgoroh"
+               android:layout_toEndOf="@+id/sp_zirgoroh"
+               android:layout_marginTop="39dp"
+               style="@style/BazdidObject" />
+
+           <EditText
+               android:layout_width="70dp"
+               android:layout_height="48dp"
+               android:textAppearance="?android:attr/textAppearanceMedium"
+               android:id="@+id/tv_y"
+               android:layout_gravity="center_vertical"
+
+               android:focusable="true"
+               android:focusableInTouchMode="true"
+
+               android:editable="true"
+               android:inputType="text" />
+
+       </TableRow>
+        <TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            >
+            <ImageButton
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:id="@+id/im_sabteirad"
+                android:layout_below="@+id/sp_rizirad"
+                android:layout_marginTop="45dp"
+                android:src="@mipmap/ic_ok"
+                android:layout_alignRight="@+id/textView2"
+                android:layout_alignEnd="@+id/textView2"
+                android:layout_toRightOf="@+id/sp_rizirad"
+                android:layout_toEndOf="@+id/sp_rizirad"
+                android:background="@android:color/transparent"
+                android:clickable="true" />
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/im_cancel"
+                android:layout_below="@+id/sp_rizirad"
+                android:layout_marginTop="45dp"
+                android:src="@mipmap/ic_delete"
+                android:layout_alignRight="@+id/textView2"
+                android:layout_alignEnd="@+id/textView2"
+                android:layout_toRightOf="@+id/sp_rizirad"
+                android:layout_toEndOf="@+id/sp_rizirad"
+                android:background="@android:color/transparent"
+                android:clickable="true" />
+        </TableRow>
+
+
+
+
+    </TableLayout>
+</ScrollView>
+</RelativeLayout>

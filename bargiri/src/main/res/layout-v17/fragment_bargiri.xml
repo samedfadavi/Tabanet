@@ -1,0 +1,1305 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/form_background">
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:background="@drawable/back"
+                    android:layout_width="180dp"
+                    android:layout_height="fill_parent"
+                    android:text="" />
+
+                <TextView
+                    android:text="    R    "
+                    android:background="@drawable/back"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"                     />
+
+                <TextView
+                    android:text="    S    "
+                    android:background="@drawable/back"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"                     />
+
+                <TextView
+                    android:text="    T    "
+                    android:background="@drawable/back"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"                     />
+
+
+                <TextView
+                    android:text="    N    "
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"/>
+                <TextView
+                    android:text="نوع کابل "
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:gravity="center" />
+                <TextView
+                    android:text="مقطع کابل"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:gravity="center" />
+
+                <TextView
+                    android:text="کد فیدر "
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:gravity="center" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_kilid_asli_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_kilid_asli_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_kilid_asli_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                        <EditText
+                            android:id="@+id/jarian_kilid_asli_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content" >
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content" >
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text=" ولتاژ زیر کلید " />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content" >
+
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content" >
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content" >
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content" >
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+
+                            <EditText
+                                android:id="@+id/enteha_feder_asli2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_asli"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:id="@+id/maghta_kabl_asli"
+                    android:inputType="numberDecimal"
+                    />
+                <TextView
+                    android:text="کلید اصلی"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_kilid_asli_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:onClick="getdata_fromBlutooth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_A_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:inputType="numberDecimal"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:onClick="text_onclick"
+                            tools:ignore="OnClick" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_A_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            android:onClick="text_onclick" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_A_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            android:onClick="text_onclick" />
+
+
+                        <EditText
+                            android:id="@+id/jarian_fider_A_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text="ولتاژ انتهای فیدر" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز"/>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_A_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_A2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_A_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_A2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_A_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_A2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+
+                        <TextView
+
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_A"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:id="@+id/maghta_kabl_A"
+                    />
+                <TextView
+                    android:text="A"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_fider_A_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:onClick="getdata_fromBlutooth" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_B_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_B_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_B_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                        <EditText
+                            android:id="@+id/jarian_fider_B_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text="ولتاژ انتهای فیدر" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز"/>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_B_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_B2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_B_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_B2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_B_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_B2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <TextView
+
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_B"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:inputType="numberDecimal"
+                    android:id="@+id/maghta_kabl_B"
+                    />
+                <TextView
+                    android:text="B"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_fider_B_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:onClick="getdata_fromBlutooth" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_C_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_C_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_C_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                        <EditText
+                            android:id="@+id/jarian_fider_C_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text="ولتاژ انتهای فیدر" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز"/>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_C_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_C2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_C_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_C2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_C_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_C2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <TextView
+
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_C"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:id="@+id/maghta_kabl_C"
+                    android:inputType="numberDecimal"
+                    />
+                <TextView
+                    android:text="C"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_fider_C_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:onClick="getdata_fromBlutooth" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_D_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_D_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_D_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                        <EditText
+                            android:id="@+id/jarian_fider_D_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text="ولتاژ انتهای فیدر" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز"/>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_D_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_D2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_D_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_D2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/enteha_feder_D_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/enteha_feder_D2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <TextView
+
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_D"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:inputType="numberDecimal"
+                    android:id="@+id/maghta_kabl_D"
+                    />
+                <TextView
+                    android:text="D"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_fider_D_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:onClick="getdata_fromBlutooth" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="180dp"
+                            android:layout_height="fill_parent"
+                            android:text="آمپراژ فازها وسیم نول" />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_E_Lr"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_E_Ls"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+                        <EditText
+                            android:id="@+id/jarian_fider_E_Lt"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                        <EditText
+                            android:id="@+id/jarian_fider_E_Ln"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="40dp"
+                            android:background="@drawable/back_white"
+                            android:singleLine="true"
+                            android:inputType="numberDecimal"
+                            />
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:background="@drawable/back"
+                            android:layout_width="120dp"
+                            android:layout_height="fill_parent"
+                            android:text="ولتاژ انتهای فیدر" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به نول" />
+                            <TextView
+                                android:background="@drawable/back"
+                                android:layout_width="60dp"
+                                android:layout_height="40dp"
+                                android:text="فاز به فاز"/>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/ebteda_ffz_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/ebteda_ffz2_Vr"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/ebteda_ffz_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/ebteda_ffz2_Vs"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+                            <EditText
+                                android:id="@+id/ebteda_ffz_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                            <EditText
+                                android:id="@+id/ebteda_ffz2_Vt"
+                                android:layout_width="@dimen/bargiri_textview_width"
+                                android:layout_height="40dp"
+                                android:background="@drawable/back_white"
+                                android:singleLine="true"
+                                android:inputType="numberDecimal"
+                                />
+                        </LinearLayout>
+                        <TextView
+
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_height="fill_parent"
+                            android:background="@drawable/back"
+                            android:singleLine="true"
+                            />
+                        <EditText
+                            android:id="@+id/rang_fider_A"
+                            android:layout_column="1"
+                            android:layout_margin="@dimen/standard_margin"
+                            android:visibility="gone"
+                            android:gravity="right"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:padding="15dp"
+                            android:text="0"
+                            android:imeOptions="actionNext"
+                            android:singleLine="true"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/rang_fider_B"
+                            android:layout_column="1"
+                            android:layout_margin="@dimen/standard_margin"
+                            android:visibility="gone"
+                            android:gravity="right"
+                            android:padding="15dp"
+                            android:text="0"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:imeOptions="actionNext"
+                            android:singleLine="true"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/rang_fider_C"
+                            android:layout_column="1"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_margin="@dimen/standard_margin"
+                            android:visibility="gone"
+                            android:gravity="right"
+                            android:padding="15dp"
+                            android:text="0"
+                            android:imeOptions="actionNext"
+                            android:singleLine="true"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/rang_fider_D"
+                            android:layout_column="1"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_margin="@dimen/standard_margin"
+                            android:visibility="gone"
+                            android:gravity="right"
+                            android:padding="15dp"
+                            android:text="0"
+                            android:imeOptions="actionNext"
+                            android:singleLine="true"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/rang_kilid_asli"
+                            android:layout_column="1"
+                            android:layout_width="@dimen/bargiri_textview_width"
+                            android:layout_margin="@dimen/standard_margin"
+                            android:visibility="gone"
+                            android:gravity="right"
+                            android:padding="15dp"
+                            android:text="0"
+                            android:imeOptions="actionNext"
+                            android:singleLine="true"
+                            android:layout_height="wrap_content" />
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Spinner
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:id="@+id/noe_kabl_E"
+                    android:entries="@array/sathe_maghta"
+                    />
+                <EditText
+
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back_white"
+                    android:singleLine="true"
+                    android:inputType="numberDecimal"
+                    android:id="@+id/maghta_kabl_E"
+                    />
+                <TextView
+                    android:text="معابر"
+                    android:layout_width="@dimen/bargiri_textview_width"
+                    android:layout_height="fill_parent"
+                    android:background="@drawable/back"
+                    android:singleLine="true"
+                    android:textAlignment="gravity"
+                    android:gravity="center" />
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/im_jarian_fider_E_Ln"
+                    android:src="@mipmap/ic_bluetouth"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:onClick="getdata_fromBlutooth" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/bargiri_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_ok"
+        android:layout_gravity="bottom|left"
+        android:elevation="3dp"
+        android:layout_margin="30dp"
+        />
+</FrameLayout>

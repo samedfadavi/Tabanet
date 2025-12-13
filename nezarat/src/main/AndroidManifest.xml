@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tba.pmnezarat">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"></uses-permission>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"></uses-permission>
+    <uses-permission android:name="android.permission.INTERNET" />
+
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <!--
+ The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but are recommended.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!-- To auto-complete the email text field in the login form with the user's emails -->
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_PROFILE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+
+    <application
+
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_sysicon"
+        android:label="@string/app_name"
+        android:debuggable="false"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true"
+
+        tools:ignore="GoogleAppIndexingWarning,HardcodedDebugMode">
+
+        <activity
+            android:name="com.tba.pmnezarat.MainActivity"
+            android:label="ثبت بازدید برمبنای داده های مکانی"
+            android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.tba.pm.BazdidActivity" />
+
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.tba.pmnezarat.BazdidActivity"
+            android:label="@string/title_activity_bazdid"
+            android:theme="@style/AppThemeWithActionBar"
+            android:windowSoftInputMode="stateHidden|adjustPan">
+            <intent-filter>
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.tba.pmnezarat.SabteTajhizActivity"
+            android:label="@string/title_activity_bazdid"
+            android:theme="@style/AppThemeWithActionBar"
+            android:windowSoftInputMode="stateHidden|adjustPan"></activity>
+        <activity
+            android:name="com.tba.pmnezarat.KalaFragment"
+            android:label="@string/title_activity_kala_fragment"></activity>
+
+        <activity
+            android:name="com.tba.pmnezarat.ShowNote"
+            android:label="طبانت ناظر"
+            >
+            <intent-filter>
+                <category android:name="android.intent.category.LAUNCHER" />
+                <action android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.tba.pmnezarat.Set_App_TypeActivity"
+            android:label="ظبانت ناظر"
+            >
+
+        </activity>
+        <activity
+            android:name="com.tba.pmnezarat.LoginActivity"
+            android:label="ظبانت ناظر"
+            android:windowSoftInputMode="stateHidden|adjustPan">
+            <intent-filter>
+
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+    </application>
+
+</manifest>

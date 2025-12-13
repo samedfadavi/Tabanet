@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/grid_selector"
+    android:divider="#ff0d25ff"
+    android:dividerPadding="20dp"
+    android:layoutMode="clipBounds"
+    android:outlineProvider="paddedBounds"
+    android:padding="5dp"
+    >
+
+    <ImageButton
+        android:id="@+id/im_delete_feeder"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:padding="5dp"
+        android:src="@mipmap/ic_delete"
+        android:visibility="visible" />
+
+    <ImageButton
+        android:id="@+id/im_edit_feeder"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:padding="5dp"
+        android:src="@mipmap/ic_edit2" />
+
+    <ImageButton
+        android:id="@+id/im_edit_bar"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:padding="5dp"
+        android:src="@mipmap/ic_bazdid" />
+
+    <TextView
+        android:id="@+id/tvirad"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="center_vertical"
+        android:autoText="false"
+        android:clickable="false"
+        android:focusable="false"
+android:textAlignment="center"
+        android:focusableInTouchMode="false"
+        android:outlineProvider="paddedBounds"
+        android:shadowColor="#ffbab1ff"
+        android:singleLine="true"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        tools:ignore="RtlCompat" />
+
+    <TextView
+        android:id="@+id/tvtedad"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="center_vertical"
+        android:clickable="false"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+</LinearLayout>

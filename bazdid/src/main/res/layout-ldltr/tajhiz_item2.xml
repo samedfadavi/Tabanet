@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:divider="#ff0d25ff"
+    android:dividerPadding="20dp"
+    android:background="@drawable/grid_selector"
+    android:layoutMode="clipBounds"
+android:padding="5dp"
+    android:outlineProvider="paddedBounds"
+    android:orientation="vertical">
+
+    <RadioButton
+        android:id="@+id/cb_mvpole"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="پایه فشار متوسط" />
+
+    <RadioButton
+        android:id="@+id/cb_oh_mv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="شبکه فشار متوسط هوایی" />
+
+    <RadioButton
+        android:id="@+id/cb_ug_mv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="شبکه فشار متوسط زمینی" />
+
+    <RadioButton
+        android:id="@+id/cb_plmdsub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="پست توزیع هوایی" />
+
+    <RadioButton
+        android:id="@+id/cb_pdmdsub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        tools:text="پست توزیع زمینی" />
+
+    <RadioButton
+        android:id="@+id/cb_lvpole"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        tools:text="پایه فشار ضعیف" />
+
+    <RadioButton
+        android:id="@+id/cb_oh_lv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        tools:text="شبکه فشار ضعیف هوایی" />
+
+    <RadioButton
+        android:id="@+id/cb_ug_lv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        tools:text="شبکه فشار ضعیف زمینی" />
+
+    <LinearLayout xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:layoutMode="clipBounds"
+        android:padding="5dp"
+        android:layout_gravity="center"
+        android:outlineProvider="paddedBounds"
+        android:orientation="horizontal" >
+        <ImageButton
+            android:id="@+id/im_taeed"
+            android:layout_margin="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:clickable="true"
+            android:src="@mipmap/ic_ok"
+            android:contentDescription="TODO" />
+
+        <ImageButton
+            android:id="@+id/im_cancel"
+            android:layout_margin="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:background="@android:color/transparent"
+            android:clickable="true"
+            android:src="@mipmap/ic_delete" />
+    </LinearLayout>
+
+</LinearLayout>

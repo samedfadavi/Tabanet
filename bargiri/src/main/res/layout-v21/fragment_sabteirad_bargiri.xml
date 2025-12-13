@@ -1,0 +1,693 @@
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layoutDirection="rtl"
+    android:layout_width="wrap_content" android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/rellayout"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@drawable/side_nav_bar"
+            android:clickable="true"
+
+            android:focusable="true"
+            android:nestedScrollingEnabled="true"
+            android:padding="10dp"
+            android:scrollbars="horizontal"
+            android:textAlignment="center"
+            tools:context=".MainActivity">
+
+
+
+                <Spinner
+                    android:id="@+id/sp_noe_kabl2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/noe_kabl"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta"
+                    app:layout_constraintTop_toTopOf="@+id/sp_noe_kabl" />
+
+                <Spinner
+                    android:id="@+id/sp_noe_kabl3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/noe_kabl"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta2"
+                    app:layout_constraintTop_toTopOf="@+id/sp_noe_kabl2" />
+
+                <Spinner
+                    android:id="@+id/sp_noe_kabl4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/noe_kabl"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta3"
+                    app:layout_constraintTop_toTopOf="@+id/sp_noe_kabl3" />
+
+                <Spinner
+                    android:id="@+id/sp_sathe_maghta2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/sathe_maghta"
+                    android:textDirection="ltr"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta"
+                    app:layout_constraintTop_toTopOf="@+id/sp_sathe_maghta" />
+
+                <Spinner
+                    android:id="@+id/sp_sathe_maghta3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/sathe_maghta"
+                    android:textDirection="ltr"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta2"
+                    app:layout_constraintTop_toTopOf="@+id/sp_sathe_maghta2" />
+
+                <Spinner
+                    android:id="@+id/sp_sathe_maghta4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/sathe_maghta"
+                    android:textDirection="ltr"
+                    app:layout_constraintStart_toEndOf="@+id/sp_sathe_maghta3"
+                    app:layout_constraintTop_toTopOf="@+id/sp_sathe_maghta3" />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/fab_cancel"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="50dp"
+                    android:clickable="true"
+                    app:backgroundTint="#BAC6FA"
+                    app:layout_constraintStart_toEndOf="@+id/fab_ok"
+                    app:layout_constraintTop_toTopOf="@id/fab_ok"
+                    app:srcCompat="@mipmap/ic_delete"
+                    tools:layout_editor_absoluteY="551dp" />
+
+                <EditText
+                    android:id="@+id/et_v_s"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_v_t"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView24"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView24"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView24" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView23"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      R     "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView24"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView24"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <EditText
+                    android:id="@+id/et_v_r"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_v_s"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView23"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView23"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView23" />
+
+                <Spinner
+                    android:id="@+id/sp_ghdrate_kelid2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/ghodrate_kilid"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView11" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView24"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      S      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView25"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView25"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <EditText
+                    android:id="@+id/et_v_t"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusDown="@id/et_v_lr"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView25"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView25"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView25" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView25"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      T      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView27"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView27"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView26"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="5dp"
+
+                    android:text=": فازها"
+                    android:textDirection="ltr"
+
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView27"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView27"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView27"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="25dp"
+                    android:ems="5"
+
+                    android:text="ولتاژ"
+                    android:textDirection="ltr"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView21"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView21"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <EditText
+                    android:id="@+id/et_am_fn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_v_r"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView18"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView18"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView18" />
+
+                <EditText
+                    android:id="@+id/et_am_ft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_am_fn"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView19"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView19"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView19" />
+
+                <EditText
+                    android:id="@+id/et_am_fs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_am_ft"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView20"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView20"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView20" />
+
+                <EditText
+                    android:id="@+id/et_am_fr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:inputType="numberDecimal"
+                    android:nextFocusForward="@id/et_am_fs"
+                    android:textAlignment="center"
+                    app:layout_constraintHorizontal_bias="0.678"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView22"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView22"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView22" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView18"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      N      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView12"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView12"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView19"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="     T      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView18"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView12"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView20"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      S      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView19"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView12"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView22"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="     R     "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView20"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView12"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView12"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="24dp"
+
+                    android:text="آمپراژ"
+                    android:textDirection="ltr"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView14"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView5"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="80dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text=" نوع فیدر:" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView2"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="80dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text=" نوع فیدر:" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView6"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="17dp"
+
+                    android:layout_marginTop="25dp"
+                    android:text="نام فیدر:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView2"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView2"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView7"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="17dp"
+
+                    android:layout_marginTop="25dp"
+                    android:text="کد فیدر:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView6"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView6"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView8"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+
+                    android:layout_marginTop="25dp"
+                    android:text="تعداد مدار:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView7"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView7"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView10"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="25dp"
+                    android:text=" سطح مقطع:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView9"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView9"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView9"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="35dp"
+                    android:text="نوع کابل:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView8"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView8"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView34"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text=" 1 "
+                    app:layout_constraintBottom_toTopOf="@+id/sp_noe_kabl"
+                    app:layout_constraintEnd_toEndOf="@+id/sp_noe_kabl"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView35"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text=" 2 "
+                    app:layout_constraintBottom_toTopOf="@+id/sp_noe_kabl2"
+                    app:layout_constraintEnd_toEndOf="@+id/sp_noe_kabl2"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView36"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text=" 3 "
+                    app:layout_constraintBottom_toTopOf="@+id/sp_noe_kabl3"
+                    app:layout_constraintEnd_toEndOf="@+id/sp_noe_kabl3"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView37"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text=" 4 "
+                    app:layout_constraintBottom_toTopOf="@+id/sp_noe_kabl4"
+                    app:layout_constraintEnd_toEndOf="@+id/sp_noe_kabl4"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView11"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+
+                    android:layout_marginTop="25dp"
+                    android:text="قدرت کلید:"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView10"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView10"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView13"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="25dp"
+
+                    android:text="فیوزهای"
+                    android:textDirection="ltr"
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView11"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView15"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      T      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView13"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView16"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      S      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView15"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView13"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView17"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="      R      "
+                    android:textDirection="ltr"
+
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView16"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView13"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView14"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="5dp"
+
+                    android:text=": منصوبه"
+                    android:textDirection="ltr"
+
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView13"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tbaTextView21"
+                    style="@style/BazdidObject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="5dp"
+
+                    android:text=":فازهاونول"
+                    android:textDirection="ltr"
+
+                    app:layout_constraintEnd_toEndOf="@+id/tbaTextView12"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView12"
+                    tools:ignore="MissingClass,MissingConstraints" />
+
+                <Spinner
+                    android:id="@+id/sp_noe_feeder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/noe_feeder"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView5"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView5" />
+
+                <Spinner
+                    android:id="@+id/sp_noe_kabl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/noe_kabl"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView9"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView9" />
+
+                <Spinner
+                    android:id="@+id/sp_am_f_t"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/am_f_m"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView15"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView15"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView15" />
+
+                <Spinner
+                    android:id="@+id/sp_am_f_s"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/am_f_m"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView16"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView16"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView16" />
+
+                <Spinner
+                    android:id="@+id/sp_am_f_r"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/am_f_m"
+                    android:textAlignment="center"
+                    app:layout_constraintLeft_toLeftOf="@+id/tbaTextView17"
+                    app:layout_constraintRight_toRightOf="@+id/tbaTextView17"
+                    app:layout_constraintTop_toBottomOf="@+id/tbaTextView17" />
+
+                <Spinner
+                    android:id="@+id/sp_sathe_maghta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/sathe_maghta"
+                    android:textDirection="ltr"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView10"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView10" />
+
+                <Spinner
+                    android:id="@+id/sp_ghdrate_kelid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:entries="@array/ghodrate_kilid"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView11"
+                    app:layout_constraintTop_toTopOf="@+id/tbaTextView11" />
+
+                <EditText
+                    android:id="@+id/et_code_feeder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="5"
+                    android:inputType="number"
+                    android:visibility="gone"
+                    app:layout_constraintBaseline_toBaselineOf="@+id/tbaTextView7"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView7" />
+
+                <EditText
+                    android:id="@+id/et_code_feeder2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="6"
+                    android:enabled="false"
+                    android:inputType="number"
+                    app:layout_constraintBaseline_toBaselineOf="@+id/tbaTextView7"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView7" />
+
+                <Spinner
+                    android:id="@+id/et_tedade_madar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="3"
+                    android:entries="@array/tedade_madar"
+
+                    android:nextFocusDown="@id/sp_noe_kabl"
+                    android:text="1"
+                    app:layout_constraintBaseline_toBaselineOf="@+id/tbaTextView8"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView8" />
+
+                <EditText
+                    android:id="@+id/et_name_feeder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/selector_defult_spinner"
+                    android:ems="10"
+                    android:inputType="text"
+                    android:nextFocusDown="@id/et_tedade_madar"
+                    app:layout_constraintBaseline_toBaselineOf="@+id/tbaTextView6"
+                    app:layout_constraintStart_toEndOf="@+id/tbaTextView6" />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/fab_ok"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+app:layout_constraintTop_toBottomOf="@id/et_v_t"
+                    app:layout_constraintLeft_toLeftOf="@id/et_v_t"
+                    android:layout_margin="20dp"
+                    android:clickable="true"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/ic_ok"
+                    app:backgroundTint="#BAC6FA"
+                    tools:layout_editor_absoluteX="349dp"
+                    tools:layout_editor_absoluteY="541dp" />
+
+                <androidx.constraintlayout.widget.Group
+                    android:id="@+id/group_noe_feeder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:constraint_referenced_ids="et_name_feeder,et_code_feeder,tbaTextView6,tbaTextView7"
+                    tools:layout_editor_absoluteX="10dp"
+                    tools:layout_editor_absoluteY="10dp" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

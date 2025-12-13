@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:divider="#ff0d25ff"
+    android:dividerPadding="20dp"
+    android:background="@drawable/grid_selector"
+    android:layoutMode="clipBounds"
+    android:outlineProvider="paddedBounds"
+    android:showDividers="beginning|middle|end">
+
+
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvnamekala"
+        android:layout_gravity="center_vertical"
+        android:clickable="false"
+
+        android:shadowColor="#ffbab1ff"
+
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:outlineProvider="paddedBounds" />
+
+    <EditText
+        android:layout_width="50dp"
+        android:layout_height="48dp"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:id="@+id/tvtedad"
+        android:layout_gravity="center_vertical"
+        android:clickable="false"
+        android:focusable="false"
+        android:editable="true"
+        android:focusableInTouchMode="false"
+        android:text="0"
+        android:inputType="numberDecimal" />
+
+
+
+
+</LinearLayout>

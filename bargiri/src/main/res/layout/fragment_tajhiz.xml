@@ -1,0 +1,189 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" tools:context="com.tba.pmbargiri.TajhizFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView android:layout_width="fill_parent" android:layout_height="fill_parent"
+        android:text="@string/hello_blank_fragment" />
+    <TableLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:divider="#ff8507ff"
+        android:dividerPadding="20dp"
+        android:showDividers="beginning|middle|end">
+
+
+
+
+        <TableRow
+            android:id="@+id/tr_olaviat1"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:dividerPadding="20dp"
+            android:divider="#ff5371ff"
+            android:layoutMode="clipBounds"
+            android:longClickable="false"
+            android:showDividers="beginning|middle|end"
+            android:background="@drawable/row_shape">
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="پست فوق توزیع:"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                style="@style/BazdidObject"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignParentTop="true"
+                 />
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+
+                android:id="@+id/tv_pft"
+
+                android:layout_alignParentTop="true"
+                />
+
+
+
+        </TableRow>
+        <TableRow
+
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:dividerPadding="20dp"
+            android:divider="#ff5371ff"
+            android:layoutMode="clipBounds"
+            android:longClickable="false"
+            android:showDividers="beginning|middle|end"
+            android:background="@drawable/row_shape">
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="فیدر فشار متوسط:"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                style="@style/BazdidObject"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignParentTop="true"
+                />
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+
+                android:id="@+id/tv_ffm"
+
+                android:layout_alignParentTop="true"
+                />
+
+
+
+        </TableRow>
+
+
+        <TableRow
+            android:id="@+id/tr_olaviat3"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:background="@drawable/row_shape">
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" عنوان:"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignTop="@+id/sp_rizirad"
+                android:layout_alignRight="@+id/textview1"
+                android:layout_alignEnd="@+id/textview1"
+                style="@style/BazdidObject" />
+            <EditText
+                android:layout_width="500dp"
+                android:layout_height="48dp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:id="@+id/tv_nametajhiz"
+                android:layout_gravity="center_vertical"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:editable="true"
+                android:inputType="text" />
+        </TableRow>
+        <TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:background="@drawable/row_shape">
+            <com.tba.pmbargiri.TbaTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="آدرس:"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_alignTop="@+id/sp_rizirad"
+                android:layout_alignRight="@+id/textview1"
+                android:layout_alignEnd="@+id/textview1"
+                style="@style/BazdidObject" />
+            <EditText
+                android:layout_width="500dp"
+                android:layout_height="48dp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:id="@+id/tv_adressetajhiz"
+                android:layout_gravity="center_vertical"
+
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+
+                android:editable="true"
+                android:inputType="text" />
+        </TableRow>
+        <TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:background="@drawable/row_shape">
+            <ImageButton
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:id="@+id/im_edittajhiz"
+                android:layout_below="@+id/sp_rizirad"
+                android:layout_marginTop="45dp"
+                android:src="@mipmap/ic_edit2"
+                android:layout_alignRight="@+id/textView2"
+                android:layout_alignEnd="@+id/textView2"
+                android:layout_toRightOf="@+id/sp_rizirad"
+                android:layout_toEndOf="@+id/sp_rizirad"
+                android:background="@android:color/transparent"
+                android:clickable="true"
+                android:layout_span="2" />
+
+        </TableRow>
+
+
+
+
+    </TableLayout>
+
+</FrameLayout>

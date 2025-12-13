@@ -1,0 +1,53 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" tools:context="com.tba.pm.PishnahadeKalaFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <HorizontalScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_centerVertical="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:weightSum="1"
+            android:background="@drawable/cell_shape"
+            android:id="@+id/linearLayout">
+
+            <androidx.appcompat.widget.SearchView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/sv_searchkala" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="کالای پیشنهاد شده برای این ایراد ثبت شود"
+                android:id="@+id/cb_addkalairad"
+                android:layout_gravity="center_horizontal|top"
+                android:checked="true" />
+            <GridView
+                android:layout_width="500dp"
+                android:layout_height="fill_parent"
+                android:id="@+id/gv_kalapishnahadi"
+                android:numColumns="1"
+                android:choiceMode="multipleChoice"
+                android:layoutMode="opticalBounds"
+                android:textFilterEnabled="false"
+                android:theme="@android:style/Widget.DeviceDefault.Light.GridView"
+                android:touchscreenBlocksFocus="false"
+                android:gravity="center|center_vertical|center_horizontal"
+                android:background="@drawable/cell_shape"
+                android:layout_alignBottom="@+id/linearLayout"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true" />
+
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+</FrameLayout>

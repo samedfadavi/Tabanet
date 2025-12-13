@@ -1,0 +1,929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/form_background"
+    >
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/standard_margin"
+       >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_selector"
+            android:layout_marginRight="@dimen/standard_margin"
+            android:layout_marginLeft="@dimen/standard_margin"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:layout_marginEnd="@dimen/standard_margin"
+            android:layout_marginStart="@dimen/standard_margin">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:id="@+id/ll_add_to_project"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:background="#ffff3234">
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+
+                    android:layout_marginBottom="@dimen/standard_margin"
+                    android:layout_marginRight="@dimen/standard_margin"
+                    android:layout_marginLeft="@dimen/standard_margin">
+
+                    <com.tba.pmmojri.TbaTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="تجهیز در برنامه وجود ندارد. اضافه شود؟"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_gravity="start"
+                        android:textAppearance="?android:attr/textAppearanceSmall"
+                        android:textColor="@android:color/black"
+                        android:layout_alignParentTop="true"
+                        />
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="@dimen/standard_margin"
+                        android:layout_marginRight="@dimen/standard_margin"
+                        android:layout_marginLeft="@dimen/standard_margin">
+
+                        <Button
+                            android:layout_width="wrap_content"
+                            android:layout_height="35dp"
+                            android:layout_marginRight="30dp"
+                            android:layout_gravity="start"
+
+                            android:text="بلی"
+                            android:padding="5dp"
+                            android:id="@+id/btn_add_to_project"/>
+                        <Button
+                            android:layout_width="wrap_content"
+                            android:layout_height="35dp"
+                            android:layout_marginRight="30dp"
+                            android:layout_gravity="start"
+
+                            android:text="خیر"
+                            android:padding="5dp"
+                            android:id="@+id/btn_cancel_add_to_project"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/standard_margin"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:layout_marginRight="@dimen/standard_margin"
+            android:layout_marginLeft="@dimen/standard_margin"
+            android:layout_marginEnd="@dimen/standard_margin"
+            android:layout_marginStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="پست فوق توزیع:"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/card_selector"
+                android:padding="5dp"
+                android:id="@+id/tv_pft"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_marginEnd="@dimen/standard_margin">
+
+                <com.tba.pmmojri.TbaTextView
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:text="فیدر فشار متوسط"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_gravity="start"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:textColor="@android:color/black"
+                    android:layout_alignParentTop="true"
+                    />
+
+                <com.tba.pmmojri.TbaTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginRight="30dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/card_selector"
+                    android:padding="5dp"
+                    android:id="@+id/tv_ffm"
+                    android:layout_marginEnd="30dp" />
+            </LinearLayout>
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:layout_marginRight="@dimen/standard_margin"
+            android:layout_marginLeft="@dimen/standard_margin"
+            android:layout_marginStart="@dimen/standard_margin"
+            android:layout_marginEnd="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="Object ID"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="center"
+                android:background="@drawable/card_selector"
+                android:padding="5dp"
+                android:id="@+id/tv_objectid"
+                android:layout_marginEnd="30dp" />
+        </LinearLayout>
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/standard_margin"
+                android:layout_marginRight="@dimen/standard_margin"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_marginEnd="@dimen/standard_margin">
+
+                <com.tba.pmmojri.TbaTextView
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:text="Location"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_gravity="start"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:textColor="@android:color/black"
+                    android:layout_alignParentTop="true"
+                    />
+
+                <com.tba.pmmojri.TbaTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginRight="30dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/card_selector"
+                    android:padding="5dp"
+                    android:id="@+id/tv_xy"
+                    android:layout_marginEnd="30dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_selector"
+        android:layout_marginRight="@dimen/standard_margin"
+        android:layout_marginLeft="@dimen/standard_margin"
+        android:layout_marginBottom="@dimen/standard_margin"
+        android:layout_marginStart="@dimen/standard_margin"
+        android:layout_marginEnd="@dimen/standard_margin">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+           android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:layout_marginTop="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="عنوان"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                android:id="@+id/tbaTextView" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:id="@+id/tv_nametajhiz"
+                android:layout_marginEnd="30dp" />
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="37dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_gravity="start"
+                android:text="آدرس"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:id="@+id/tv_address"
+                android:layout_marginEnd="30dp" />
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="طول شبکه مشجر"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:inputType="numberDecimal"
+                android:id="@+id/tv_toleshabake_moshajjar"
+                android:layout_marginEnd="30dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="کد پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                android:id="@+id/tv1" />
+
+            <EditText
+                android:id="@+id/code_paieh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:layout_marginEnd="30dp" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tr_olaviat3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="ارتفاع"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                android:id="@+id/tbaTextView3" />
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/ertefaa_item"
+                android:padding="5dp"
+                android:id="@+id/sp_ertefa"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="کشش"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/keshsh_item"
+                android:id="@+id/sp_keshesh"
+                android:padding="10dp"
+                android:gravity="center"
+                android:layout_marginEnd="30dp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="سال ساخت"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:id="@+id/tv_salesakht"
+                android:maxLength="4"
+                android:text="13"
+                android:layout_marginEnd="30dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="جنس پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:lineSpacingExtra="4dp"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <Spinner
+                android:id="@+id/jens_paieh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/jens_paieh_item"
+                android:padding="5dp"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin"
+            android:visibility="gone"
+            android:paddingEnd="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="تعدا مدار ورودی به پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <Spinner
+                android:id="@+id/tedad_madar_vorodi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/tedad_madar_vp"
+                android:padding="5dp"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+            android:visibility="gone"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/standard_margin"
+        android:paddingRight="@dimen/standard_margin"
+        android:paddingLeft="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin">
+
+        <com.tba.pmmojri.TbaTextView
+            android:layout_width="@dimen/textView_width"
+            android:layout_height="40dp"
+            android:text="مقطع هادی فیدر(1)ورودی به پایه"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:layout_gravity="start"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:textColor="@android:color/black"
+            android:layout_alignParentTop="true"
+            android:lineSpacingExtra="4dp"
+            />
+
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="30dp"
+            android:layout_gravity="start"
+            android:background="@drawable/selector_defult_spinner"
+            android:entries="@array/maghta_hadi_item"
+            android:id="@+id/sp_maghta1"
+            android:padding="10dp"
+            android:gravity="center"
+            android:layout_marginEnd="30dp" />
+
+
+    </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:visibility="gone"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="جنس هادی فیدر(1)ورودی به پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:lineSpacingExtra="4dp"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <Spinner
+                android:id="@+id/jens_madar1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/jense_hadi_item"
+                android:padding="5dp"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="مقطع هادی فیدر(2)ورودی به پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                android:lineSpacingExtra="4dp"
+                />
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/maghta_hadi_item"
+                android:id="@+id/sp_maghta2"
+                android:padding="10dp"
+                android:gravity="center"
+                android:layout_marginEnd="30dp" />
+
+
+        </LinearLayout>
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:paddingRight="@dimen/standard_margin"
+            android:paddingLeft="@dimen/standard_margin"
+            android:paddingEnd="@dimen/standard_margin"
+            android:paddingStart="@dimen/standard_margin">
+
+            <com.tba.pmmojri.TbaTextView
+                android:layout_width="@dimen/textView_width"
+                android:layout_height="40dp"
+                android:text="جنس هادی فیدر(2)ورودی به پایه"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:lineSpacingExtra="5dp"
+                android:layout_gravity="start"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@android:color/black"
+                android:layout_alignParentTop="true"
+                />
+
+            <Spinner
+                android:id="@+id/jens_madar2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:entries="@array/jense_hadi_item"
+                android:padding="5dp"
+                android:layout_marginEnd="30dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_selector"
+            android:layout_marginRight="@dimen/standard_margin"
+            android:layout_marginLeft="@dimen/standard_margin"
+            android:layout_marginBottom="@dimen/standard_margin"
+            android:visibility="gone"
+            android:layout_marginEnd="@dimen/standard_margin"
+            android:layout_marginStart="@dimen/standard_margin">
+
+
+            <RadioGroup
+                android:id="@+id/RG_jemper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_gravity="end"
+                android:layout_marginBottom="@dimen/standard_margin_x"
+                android:paddingRight="@dimen/standard_margin"
+                android:paddingLeft="@dimen/standard_margin"
+                android:paddingEnd="@dimen/standard_margin"
+                android:paddingStart="@dimen/standard_margin">
+
+                <RadioButton
+                    android:text="جمپر دارد"
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:id="@+id/jemper_d"
+                    android:layout_weight="1"
+                    android:layout_marginBottom="@dimen/standard_margin_x"/>
+
+                <RadioButton
+                    android:text="جمپر ندارد"
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:id="@+id/jemper_n"
+                    android:layout_weight="1"
+                    android:layout_marginBottom="@dimen/standard_margin_x"
+                    android:checked="true"/>
+            </RadioGroup>
+
+
+            <RadioGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/RG_Secsioner"
+                android:layout_below="@id/RG_jemper"
+                android:layout_gravity="end"
+                android:layout_marginBottom="@dimen/standard_margin_x"
+                android:paddingRight="@dimen/standard_margin"
+                android:paddingLeft="@dimen/standard_margin"
+                android:paddingStart="@dimen/standard_margin"
+                android:paddingEnd="@dimen/standard_margin">
+
+                <RadioButton
+                    android:text="سکسیونر دارد"
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:id="@+id/flag_sec_T"
+                    android:layout_marginBottom="@dimen/standard_margin_x"
+
+                    android:layout_weight="1" />
+
+                <RadioButton
+                    android:text="سکسیونر ندارد"
+                    android:layout_width="@dimen/textView_width"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="@dimen/standard_margin_x"
+                    android:checked="true"
+                    android:id="@+id/flag_sec_f"
+                    android:layout_weight="1" />
+            </RadioGroup>
+
+
+            <EditText
+                android:id="@+id/serial_sec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:layout_toLeftOf="@id/RG_Secsioner"
+                android:layout_alignTop="@id/RG_Secsioner"
+                android:hint="سریال"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_marginEnd="30dp"
+                android:layout_toStartOf="@id/RG_Secsioner" />
+
+
+            <RadioGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/RG_katod"
+                android:layout_below="@id/RG_Secsioner"
+                android:layout_gravity="end"
+                android:layout_marginBottom="@dimen/standard_margin_x" >
+
+                <RadioButton
+                    android:id="@+id/flag_katod_T"
+                    android:text="کات اوت تیغه ای دارد"
+                    android:layout_width="180dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="@dimen/standard_margin_x"
+                    android:layout_weight="1" />
+
+                <RadioButton
+                    android:text="کات اوت تیغه ای ندارد"
+                    android:layout_width="180dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="@dimen/standard_margin_x"
+                    android:checked="true"
+                    android:id="@+id/flag_katod_F"
+                    android:layout_weight="1" />
+            </RadioGroup>
+
+            <!--<RadioGroup-->
+                <!--android:layout_width="wrap_content"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:orientation="vertical"-->
+                <!--android:id="@+id/RG_katod"-->
+                <!--android:layout_below="@id/RG_Secsioner"-->
+                <!--android:layout_gravity="right"-->
+                <!--android:layout_marginBottom="@dimen/standard_margin_x">-->
+
+                <!--<RadioButton-->
+                    <!--android:text="کات اوت تیغه ای دارد"-->
+                    <!--android:layout_width="@dimen/textView_width"-->
+                    <!--android:layout_height="40dp"-->
+                    <!--android:layout_marginBottom="@dimen/standard_margin_x"-->
+
+                    <!--/>-->
+
+                <!--<RadioButton-->
+                    <!--android:text="کات اوت تیغه ای ندارد"-->
+                    <!--android:layout_width="@dimen/textView_width"-->
+                    <!--android:layout_height="40dp"-->
+                    <!--android:layout_marginBottom="@dimen/standard_margin_x"-->
+                    <!--android:checked="true"-->
+                    <!--/>-->
+            <!--</RadioGroup>-->
+
+
+            <EditText
+                android:id="@+id/serial_katod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_gravity="start"
+                android:background="@drawable/selector_defult_spinner"
+                android:padding="5dp"
+                android:layout_toLeftOf="@id/RG_katod"
+                android:layout_alignTop="@id/RG_katod"
+                android:hint="سریال"
+                android:layout_marginLeft="@dimen/standard_margin"
+                android:layout_marginStart="@dimen/standard_margin"
+                android:layout_toStartOf="@id/RG_katod"
+                android:layout_marginEnd="30dp" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+        <ImageButton
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+            android:id="@+id/im_edittajhiz"
+
+
+            android:src="@mipmap/ic_ok"
+
+            android:background="@android:color/transparent"
+            android:clickable="true"
+            android:layout_span="2" />
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/im_deletetajhiz"
+android:visibility="gone"
+
+            android:src="@mipmap/ic_trash"
+
+            android:background="@android:color/transparent"
+            android:clickable="true"
+            />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
+
+
+
+
+
+</FrameLayout>

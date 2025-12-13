@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:apps="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_bazdidhaie_emroz1"
+        android:icon="@mipmap/ic_bazdidemroz"
+        android:title="بازدیدهای امروز-فشار متوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidhaie_emroz2"
+        android:icon="@mipmap/ic_bazdidemroz"
+        android:title="بازدیدهای امروز-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidhaie_emroz3"
+        android:icon="@mipmap/ic_bazdidemroz"
+        android:title="بازدیدهای امروز-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_farda1"
+        android:icon="@mipmap/ic_bazdidfarda"
+        android:title="بازدیدهای فردا-فشار متوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_farda2"
+        android:icon="@mipmap/ic_bazdidfarda"
+        android:title="بازدیدهای فردا-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_farda3"
+        android:icon="@mipmap/ic_bazdidfarda"
+        android:title="بازدیدهای فردا-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_diroz1"
+        android:icon="@mipmap/ic_bazdiddiroz"
+        android:title="بازدیدهای دیروز-فشارمتوسط "
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_diroz2"
+        android:icon="@mipmap/ic_bazdiddiroz"
+        android:title="بازدیدهای دیروز-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdiadhaie_diroz3"
+        android:icon="@mipmap/ic_bazdiddiroz"
+        android:title="بازدیدهای دیروز-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidshode1"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات بازدید شده-فشار متوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidshode2"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات بازدید شده-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidshode3"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="تجهیزات بازدید شده-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidnashode1"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات بازدید نشده-فشارمتوسط"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidnashode2"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات بازدید نشده-پست توزیع"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_bazdidnashode3"
+        android:icon="@mipmap/ic_bazdidnashode"
+        android:title="تجهیزات بازدید نشده-فشار ضعیف"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_akharinbazdidshode"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="آخرین نقطه بازدید"
+        apps:showAsAction="withText"
+        />
+    <item
+        android:id="@+id/menu_manateghebazdidshode"
+        android:icon="@mipmap/ic_bazdidshode"
+        android:title="مناظق بازدید شده"
+        apps:showAsAction="withText"
+        />
+
+
+</menu>

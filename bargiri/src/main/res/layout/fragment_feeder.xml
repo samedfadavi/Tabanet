@@ -1,0 +1,43 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:paddingStart="@dimen/activity_horizontal_margin"
+    android:paddingEnd="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    tools:context="com.tba.pmbargiri.FeederFragment"
+    style="@style/form_bazdid"
+    tools:ignore="MissingDefaultResource">
+
+    <com.tba.pmbargiri.TbaTextView
+        android:id="@+id/emptyKalaPishnahadi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="برای این ایراد کالایی پیشنهاد نشده است"
+        android:visibility="gone"
+        tools:ignore="MissingConstraints" />
+
+    <GridView
+        android:id="@+id/gv_feeders"
+        android:layout_width="753dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/cell_shape"
+        android:choiceMode="multipleChoice"
+        android:layoutMode="opticalBounds"
+        android:numColumns="1"
+        android:textFilterEnabled="false"
+        android:theme="@android:style/Widget.DeviceDefault.Light.GridView"
+        android:touchscreenBlocksFocus="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

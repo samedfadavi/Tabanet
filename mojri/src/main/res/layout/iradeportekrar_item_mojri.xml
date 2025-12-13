@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:divider="#ff0d25ff"
+    android:dividerPadding="20dp"
+    android:background="@drawable/grid_selector"
+    android:layoutMode="clipBounds"
+    android:outlineProvider="paddedBounds"
+    android:showDividers="beginning|middle|end">
+    <ImageButton
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+        android:id="@+id/im_sabteirad"
+        android:layout_below="@+id/sp_rizirad"
+        android:layout_marginTop="45dp"
+        android:src="@mipmap/ic_add"
+        android:layout_alignRight="@+id/textView2"
+        android:layout_alignEnd="@+id/textView2"
+        android:layout_toRightOf="@+id/sp_rizirad"
+        android:layout_toEndOf="@+id/sp_rizirad"
+        android:background="@android:color/transparent"
+        android:clickable="true" />
+    <ImageButton
+        android:layout_width="wrap_content"
+android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:id="@+id/im_sabteirad2"
+        android:layout_below="@+id/sp_rizirad"
+        android:layout_marginTop="45dp"
+        android:src="@mipmap/ic_edit2"
+        android:layout_alignRight="@+id/textView2"
+        android:layout_alignEnd="@+id/textView2"
+        android:layout_toRightOf="@+id/sp_rizirad"
+        android:layout_toEndOf="@+id/sp_rizirad"
+        android:background="@android:color/transparent"
+        android:clickable="true" />
+    <TextView
+        android:layout_width="600dp"
+        android:singleLine="true"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvirad"
+        android:layout_gravity="center_vertical"
+        android:clickable="false"
+
+        android:shadowColor="#ffbab1ff"
+        android:autoText="false"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:outlineProvider="paddedBounds" />
+    <Spinner
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/sp_olaviat1"
+        android:spinnerMode="dropdown"
+        style="@style/BazdidObject"
+        android:layout_alignTop="@+id/textView2"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_toLeftOf="@+id/textView2"
+        android:layout_toStartOf="@+id/textView2" />
+    <Spinner
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/sp_olaviat2"
+        android:spinnerMode="dropdown"
+        style="@style/BazdidObject"
+        android:layout_alignTop="@+id/textView2"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_toLeftOf="@+id/textView2"
+        android:layout_toStartOf="@+id/textView2" />
+    <Spinner
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/sp_olaviat3"
+        android:spinnerMode="dropdown"
+        style="@style/BazdidObject"
+        android:layout_alignTop="@+id/textView2"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_toLeftOf="@+id/textView2"
+        android:layout_toStartOf="@+id/textView2" />
+    <EditText
+        android:layout_width="200dp"
+        android:layout_height="48dp"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvtedad_irad"
+        android:layout_gravity="center_vertical"
+
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:text="1"
+        android:editable="true"
+        android:inputType="numberDecimal" />
+    <CheckBox
+        android:layout_width="100dp"
+        android:text="خاموشی"
+        android:layout_height="wrap_content"
+        android:id="@+id/cbkhamoshi"
+        android:layout_column="1"
+        android:checked="false" />
+    <CheckBox
+        android:layout_width="100dp"
+        android:text="ترموویژن"
+        android:layout_height="wrap_content"
+        android:id="@+id/cbtermo"
+        android:layout_column="1"
+        android:checked="false" />
+    <CheckBox
+        android:layout_width="100dp"
+        android:text="حط گرم"
+        android:layout_height="wrap_content"
+        android:id="@+id/cbkhategarm"
+        android:layout_column="1"
+        android:checked="false" />
+    <CheckBox
+        android:layout_width="100dp"
+        android:text="کانون خطر"
+        android:layout_height="wrap_content"
+        android:id="@+id/cbkanonekhatar"
+        android:layout_column="1"
+        android:checked="false" />
+
+</LinearLayout>

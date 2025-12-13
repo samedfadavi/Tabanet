@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:dividerPadding="20dp"
+    android:background="@drawable/grid_selector"
+    android:layoutMode="clipBounds"
+    android:outlineProvider="paddedBounds"
+    android:showDividers="beginning|middle|end">
+    <ImageButton
+        android:layout_width="wrap_content"
+android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:id="@+id/im_canceltamir"
+        android:layout_below="@+id/sp_rizirad"
+        android:layout_marginTop="45dp"
+        android:src="@mipmap/ic_tamirnashode"
+        android:layout_alignRight="@+id/textView2"
+        android:layout_alignEnd="@+id/textView2"
+        android:layout_toRightOf="@+id/sp_rizirad"
+        android:layout_toEndOf="@+id/sp_rizirad"
+        android:background="@android:color/transparent"
+        android:clickable="true" />
+
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvonvan"
+        android:layout_gravity="center_vertical"
+
+
+        android:shadowColor="#ffbab1ff"
+
+        android:outlineProvider="paddedBounds" />
+
+
+</LinearLayout>

@@ -1,0 +1,178 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_gravity="center"
+    android:id="@+id/main_panel"
+    tools:context="com.tba.pmnezarat.LoginActivity"
+
+    android:outlineProvider="paddedBounds"
+    android:background="@android:color/white">
+
+    <!-- Login progress -->
+
+    <EditText
+            android:id="@+id/username"
+            android:layout_width="400dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+android:drawableLeft="@drawable/u2"
+
+
+            android:hint="نام کاربری"
+
+            android:focusableInTouchMode="true"
+            android:elevation="14dp"
+            android:maxLines="1"
+            android:singleLine="true"
+
+            android:textColorHint="@android:color/darker_gray"
+            android:textColor="@android:color/black"
+            android:background="@drawable/username_text"
+            android:textSize="20sp"
+            android:textAlignment="viewEnd"
+            android:layout_below="@+id/et_appname"
+            android:layout_centerHorizontal="true"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="3dp"
+            android:paddingTop="3dp"
+            android:inputType="text"
+            android:layout_alignParentEnd="false" />
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="400dp"
+            android:layout_height="60dp"
+
+            android:elevation="14dp"
+            android:layout_marginTop="30dp"
+            android:hint="کلمه عبور"
+
+            android:privateImeOptions="@string/action_sign_in"
+            android:imeActionLabel="@string/action_sign_in_short"
+            android:imeOptions="actionUnspecified"
+            android:drawableLeft="@drawable/p2"
+            android:singleLine="true"
+
+
+            android:textColorHint="@android:color/darker_gray"
+            android:textColor="@android:color/black"
+            android:background="@drawable/username_text"
+            android:textSize="20sp"
+            android:textAlignment="viewEnd"
+            android:layout_below="@+id/username"
+            android:layout_centerHorizontal="true"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:password="true" />
+    <Spinner
+        android:id="@+id/sp_zamanbandi"
+        android:layout_width="400dp"
+        android:textSize="20sp"
+        android:layout_height="70dp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/username_text"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:elevation="20dp"
+
+        android:layout_below="@+id/password" />
+    <ImageButton
+        android:id="@+id/btn_delete"
+        android:layout_width="50dp"
+        android:layout_height="68dp"
+        android:layout_toLeftOf="@+id/sp_zamanbandi"
+        android:layout_alignTop="@id/sp_zamanbandi"
+
+
+
+
+
+
+        android:background="@android:color/transparent"
+        android:elevation="20dp"
+        android:gravity="left"
+        android:src="@mipmap/ic_delete"
+        android:textSize="30sp" />
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="400dp"
+        android:layout_height="70dp"
+        android:gravity="center"
+        android:background="@drawable/login_btn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="ورود"
+        android:textSize="30sp"
+        android:elevation="20dp"
+
+        android:layout_below="@+id/sp_zamanbandi" />
+
+    <TextView
+        android:id="@+id/tv_get_bazdid_file"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/btn_login"
+        android:layout_marginTop="10dp"
+        android:padding="8dp"
+        android:text="دریافت برنامه نظارت"
+        android:textAlignment="center"
+        android:textColor="@color/design_default_color_primary"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+
+
+
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/sherkat_logo"
+android:background="@android:color/transparent"
+
+        app:srcCompat="@mipmap/ic_logo1"
+        android:contentDescription="@null"
+
+
+
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true" />
+
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/et_sherkat"
+        android:text="شرکت توزیع نیروی برق  کردستان"
+        android:layout_alignParentEnd="false"
+        android:layout_alignParentTop="false"
+        android:textAlignment="center"
+        android:layout_below="@+id/sherkat_logo"
+        android:textSize="30sp"
+        android:layout_marginTop="10dp"
+        android:textColor="@android:color/black"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/et_appname"
+        android:text="سامانه نظارت بر بازدید و تعمیر"
+        android:textAlignment="center"
+        android:layout_below="@+id/et_sherkat"
+
+
+        android:layout_marginTop="20dp"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black" />
+
+</RelativeLayout>
+
+
+

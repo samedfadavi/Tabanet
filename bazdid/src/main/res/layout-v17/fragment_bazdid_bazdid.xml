@@ -1,0 +1,16 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.tba.pm.BazdidActivity$PlaceholderFragment"
+    style="@style/form_bazdid">
+    <GridView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/gv_iradetajhiz"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:listSelector="@drawable/grid_selector"
+        android:numColumns="1"
+        android:choiceMode="singleChoice"
+         />
+</RelativeLayout>

@@ -1,0 +1,72 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 591456 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:328), pid=3236, tid=8600
+#
+# JRE version: 7.0_25-b16
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (23.25-b01 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000008d88000):  JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=8600, stack(0x000000000a4e0000,0x000000000a5e0000)]
+
+Stack: [0x000000000a4e0000,0x000000000a5e0000]
+
+Current CompileTask:
+C2:  31646  724             com.android.dx.cf.code.ConcreteMethod::<init> (262 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000000008d8f000 JavaThread "Service Thread" daemon [_thread_blocked, id=7924, stack(0x000000000a1d0000,0x000000000a2d0000)]
+  0x0000000008d8a000 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=9012, stack(0x0000000009ea0000,0x0000000009fa0000)]
+=>0x0000000008d88000 JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=8600, stack(0x000000000a4e0000,0x000000000a5e0000)]
+  0x0000000008d87000 JavaThread "Attach Listener" daemon [_thread_blocked, id=7996, stack(0x000000000a370000,0x000000000a470000)]
+  0x0000000008d7f800 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=6184, stack(0x000000000a0d0000,0x000000000a1d0000)]
+  0x00000000021c1800 JavaThread "Finalizer" daemon [_thread_blocked, id=3644, stack(0x0000000009fb0000,0x000000000a0b0000)]
+  0x00000000021c0800 JavaThread "Reference Handler" daemon [_thread_blocked, id=4556, stack(0x0000000009bf0000,0x0000000009cf0000)]
+  0x00000000020cd800 JavaThread "main" [_thread_in_Java, id=2396, stack(0x0000000002500000,0x0000000002600000)]
+
+Other Threads:
+  0x0000000008cf1800 VMThread [stack: 0x0000000009da0000,0x0000000009ea0000] [id=3868]
+  0x0000000008d8f800 WatcherThread [stack: 0x000000000a620000,0x000000000a720000] [id=8996]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ PSYoungGen      total 204800K, used 77056K [0x00000000eaab0000, 0x0000000100000000, 0x0000000100000000)
+  eden space 183936K, 38% used [0x00000000eaab0000,0x00000000eeef20d8,0x00000000f5e50000)
+  from space 20864K, 34% used [0x00000000f5e50000,0x00000000f654e1c8,0x00000000f72b0000)
+  to   space 34624K, 0% used [0x00000000fde30000,0x00000000fde30000,0x0000000100000000)
+ ParOldGen       total 114688K, used 61948K [0x00000000c0000000, 0x00000000c7000000, 0x00000000eaab0000)
+  object space 114688K, 54% used [0x00000000c0000000,0x00000000c3c7f318,0x00000000c7000000)
+ PSPermGen       total 21248K, used 5953K [0x00000000bae00000, 0x00000000bc2c0000, 0x00000000c0000000)
+  object space 21248K, 28% used [0x00000000bae00000,0x00000000bb3d04f0,0x00000000bc2c0000)
+
+Card table byte_map: [0x0000000005600000,0x0000000005830000] byte_map_base: 0x0000000005029000
+
+Polling page: 0x0000000000440000
+
+Code Cache  [0x0000000002600000, 0x00000000028b0000, 0x0000000005600000)
+ total_blobs=937 nmethods=705 adapters=183 free_code_cache=46614Kb largest_free_block=47566272
+
+Compilation events (10 events):

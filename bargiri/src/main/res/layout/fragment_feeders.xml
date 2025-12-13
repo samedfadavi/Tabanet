@@ -1,0 +1,64 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/form_bazdid"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:paddingStart="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingEnd="@dimen/activity_horizontal_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    tools:context="com.tba.pmbargiri.FeederFragment"
+    tools:ignore="MissingDefaultResource">
+
+    <com.tba.pmbargiri.TbaTextView
+        android:id="@+id/emptyKalaPishnahadi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="7dp"
+        android:text="برای این تجهیز اطلاعات فیدر ثبت نشده است"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <GridView
+        android:id="@+id/gv_feeders"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+
+
+        android:background="#CDDCE8"
+        android:choiceMode="multipleChoice"
+        android:layoutMode="opticalBounds"
+        android:numColumns="1"
+        android:textFilterEnabled="false"
+        android:theme="@android:style/Widget.DeviceDefault.Light.GridView"
+        android:touchscreenBlocksFocus="false"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/bargiri_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:elevation="3dp"
+        android:src="@mipmap/ic_add"
+        app:backgroundTint="#CDDCE8"
+        app:borderWidth="2dp"
+        app:elevation="20dp"
+        app:fabSize="auto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:rippleColor="#1B1A1A"
+        tools:ignore="MissingConstraints" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

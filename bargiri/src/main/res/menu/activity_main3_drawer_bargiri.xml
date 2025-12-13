@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    tools:showIn="@layout/activity_main_bargiri">
+
+    <item android:id="@+id/menu_bazdid" android:title=" بارگیری"  >
+        <menu  >
+
+            <item
+                android:id="@+id/menu_bazdidshode"
+                android:icon="@mipmap/ic_bazdidshode"
+                android:title="تجهیزات بارگیری شده "
+
+                />
+
+            <item
+                android:id="@+id/menu_bazdidnashode"
+                android:icon="@mipmap/ic_bazdidnashode"
+                android:title="تجهیزات بارگیری نشده"
+
+                />
+
+        </menu>
+    </item>
+    <item android:title="تنظیمات">
+<menu>
+        <item   android:checkable="true"
+            android:actionLayout="@layout/action_checkbox"
+
+app:actionViewClass="androidx.appcompat.widget.AppCompatCheckBox"
+            android:title="مکانیاب"
+            android:id="@+id/menu_search_place"
+
+            />
+
+</menu>
+    </item>
+
+</menu>

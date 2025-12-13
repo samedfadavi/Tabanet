@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:divider="#ff0d25ff"
+    android:dividerPadding="20dp"
+    android:background="@drawable/grid_selector"
+    android:layoutMode="clipBounds"
+    android:padding="10dp"
+    android:gravity="center_vertical"
+    android:outlineProvider="paddedBounds"
+    >
+
+    <ImageButton
+        android:id="@+id/im_sabteirad"
+
+        android:layout_width="50dp"
+        android:layout_height="fill_parent"
+        android:background="@android:color/transparent"
+
+        android:clickable="true"
+        android:src="@android:color/transparent" />
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvonvan"
+        android:layout_gravity="center_vertical"
+        android:clickable="true"
+
+
+        />
+
+    <TextView
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvdarsade_nezarat"
+        android:layout_gravity="center_vertical"
+        android:clickable="true"
+
+
+        />
+
+
+    <TextView
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:id="@+id/tvdasrsadenezaratshode"
+        android:layout_gravity="center_vertical"
+        android:clickable="true"
+
+
+        />
+
+</LinearLayout>

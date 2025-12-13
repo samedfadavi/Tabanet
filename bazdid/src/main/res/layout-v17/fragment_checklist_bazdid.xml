@@ -1,0 +1,180 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" tools:context="com.tba.pm.TajhizFragment">
+
+    <HorizontalScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="ثبت بازدید بدون مشاهده ایراد"
+                    android:id="@+id/btn_sabte_bedone_irad"
+                    />
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="ثبت ایراد تجهیز"
+                    android:id="@+id/btn_sabte__irad"
+                    />
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تایید ایرادات قبلی"
+                    android:id="@+id/btn_taeede_iradate_ghabli"
+                    />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:orientation="horizontal">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="fill_parent"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true"
+                    android:divider="#ff8507ff"
+                    android:dividerPadding="20dp"
+                    android:showDividers="beginning|middle|end">
+                    <TableRow
+                        android:layout_width="wrap_content"
+                        android:layout_height="fill_parent"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentStart="true"
+
+                        android:background="@drawable/cell_shape"
+                        android:id="@+id/addtree">
+                    </TableRow>
+
+
+
+
+
+                </TableLayout>
+
+
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="fill_parent"
+                    android:orientation="vertical">
+                    <ImageButton
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_sabteirad"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_back"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+                    <ImageButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_delete"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_next"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+                    <ImageButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_edit"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_edit"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+                    <ImageButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_tamirshode"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_sysicon"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+                    <ImageButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_tamirnashode"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_tamirnashode"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+                    <ImageButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/im_edittamir"
+                        android:layout_below="@+id/sp_rizirad"
+                        android:layout_marginTop="10dp"
+                        android:src="@mipmap/ic_edittamir"
+                        android:layout_alignRight="@+id/textView2"
+                        android:layout_alignEnd="@+id/textView2"
+                        android:layout_toRightOf="@+id/sp_rizirad"
+                        android:layout_toEndOf="@+id/sp_rizirad"
+                        android:background="@android:color/transparent"
+                        android:clickable="true" />
+
+                </LinearLayout>
+                <com.tba.pm.TbaTextView
+                    android:id="@+id/emptyIradeTajhiz"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="برای این تجهیز ایرادی ثبت نشده است"
+                    android:visibility="gone" />
+                <GridView
+                    android:layout_width="600dp"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/gv_iradetajhiz"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:listSelector="@drawable/grid_selector"
+                    android:numColumns="1"
+                    android:choiceMode="singleChoice"
+                    />
+
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+</FrameLayout>

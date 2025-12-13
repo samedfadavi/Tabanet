@@ -1,0 +1,41 @@
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion 28
+    buildToolsVersion "28.0.3"
+    packageBuildConfig(true)
+
+    defaultConfig {
+        minSdkVersion 15
+        targetSdkVersion 26
+        multiDexEnabled true
+        versionName "1.0"
+        versionCode 1
+        ndk {
+            abiFilters "armeabi", "armeabi-v7a", "x86", "mips" ,"arm64-v8a","x86_64"
+        }
+
+    }
+    packagingOptions {
+        exclude 'META-INF/LGPL2.1'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/NOTICE'
+        pickFirst 'lib/armeabi-v7a/libruntimecore_java.so'
+        pickFirst 'lib/mips/libruntimecore_java.so'
+        pickFirst 'lib/x86/libruntimecore_java.so'
+        exclude 'androidsupportmultidexversion.txt' //
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.0.0'
+
+}
+
+
